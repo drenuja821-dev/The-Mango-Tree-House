@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The The Mango Tree House – Private Guesthouse in Hikkaduwa, Sri Lanka</title>
+<meta name="description" content="A peaceful private tropical guesthouse in Hikkaduwa, Sri Lanka. Two bedrooms, garden, outdoor dining and authentic Sri Lankan hospitality. Book direct.">
+<meta property="og:title" content="The Mango Tree House – Hikkaduwa"><meta property="og:image" content="images/exterior.jpg">
+<meta name="theme-color" content="#12261a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥭</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Fraunces:opsz,wght@9..144,300;9..144,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header id="hd"><nav aria-label="Main">
+  <a class="logo" href="#top">The The Mango Tree House</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  <ul id="menu">
+    <li><a href="#top">Home</a></li><li><a href="#about">About</a></li><li><a href="#stay">Stay</a></li><li><a href="#experiences">Experiences</a></li>
+    <li><a href="#food">Food</a></li><li><a href="#transport">Transport</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li>
+    <li><a class="btn" href="#book">Book now</a></li>
+  </ul>
+</nav></header>
+
+<section class="hero">
+  <div class="bg" role="img" aria-label="The Mango Tree House veranda among the mango trees"></div>
+  <div class="in">
+    <p class="sub">Hikkaduwa, Sri Lanka</p>
+    <h1>Escape to Your Own Tropical Paradise.</h1>
+    <p class="lead">Discover the beauty of Hikkaduwa, where peaceful surroundings, tropical nature and authentic Sri Lankan hospitality come together.</p>
+    <div class="btns"><a class="btn light" href="#book">Book your stay</a><a class="btn ghost" href="#stay">Explore the villa</a></div>
+  </div>
+  <form class="bar" id="heroForm">
+    <div><label for="h-in">Check-in</label><input id="h-in" type="date" required></div>
+    <div><label for="h-out">Check-out</label><input id="h-out" type="date" required></div>
+    <div><label for="h-g">Guests</label><select id="h-g"><option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option></select></div>
+    <button class="btn primary">Search availability</button>
+  </form>
+</section>
+
+<section id="about"><div class="wrap about">
+  <div class="pair"><img class="a" src="images/exterior.jpg" alt="Veranda of The Mango Tree House" loading="lazy"><img class="b" src="images/side-path.jpg" alt="Tiled garden path lined with planters" loading="lazy"></div>
+  <div>
+    <p class="sub">Our story</p>
+    <h2>A peaceful home beneath two mango trees.</h2>
+    <p class="lead">The Mango Tree House takes its name from the two mango trees that shade the property. It is a private tropical home surrounded by garden, made for slowing down: mornings on the veranda, long meals outdoors, and the easy warmth of Sri Lankan hospitality.</p>
+    <ul class="facts"><li>Peaceful tropical atmosphere</li><li>Private accommodation</li><li>Garden surroundings</li><li>Sri Lankan hospitality</li><li>Relaxation and privacy</li></ul>
+  </div>
+</div></section>
+
+<section class="band" aria-label="Find your peace in paradise"><p>Find Your Peace in Paradise.</p></section>
+
+<section id="stay" class="cream"><div class="wrap">
+  <div class="sechead"><p class="sub">Accommodation</p><h2>Your own private guesthouse.</h2></div>
+  <div class="bento">
+    <img class="w" src="images/living.jpg" alt="Living room with vaulted timber ceiling" loading="lazy">
+    <img src="images/bedroom-1.jpg" alt="Air-conditioned bedroom" loading="lazy">
+    <img class="t" src="images/courtyard-bath.jpg" alt="Private walled courtyard with sunken bath" loading="lazy">
+    <img src="images/kitchen-1.jpg" alt="Kitchen" loading="lazy">
+    <img class="h" src="images/bedroom-2.jpg" alt="Second bedroom" loading="lazy"><img class="h" src="images/dining.jpg" alt="Dining area" loading="lazy">
+  </div>
+  <div class="detail">
+    <div>
+      <h3>Entire guesthouse, air-conditioned</h3>
+      <p class="lead">A whole guesthouse to yourselves: a high timber-ceilinged living and dining space, a kitchen, two air-conditioned bedrooms, and a private walled garden courtyard with outdoor dining.</p>
+      <div class="quick"><span>Up to 4 guests</span><span>2 bedrooms</span><span>2 beds</span><span>1 bathroom</span></div>
+    </div>
+    <div>
+      <h3>Facilities</h3>
+      <ul class="fac"><li>Kitchen</li><li>Wi-Fi</li><li>Dedicated workspace</li><li>Free parking</li><li>Hot tub</li><li>Garden</li><li>Outdoor dining</li><li>Air conditioning</li><li>Bathtub</li><li>Washer and dryer</li><li>Pet-friendly</li></ul>
+      <p class="price" id="rate"></p><a class="btn primary" href="#book">Check availability</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="book"><div class="wrap">
+  <div class="sechead"><p class="sub">Direct booking</p><h2>Reserve your stay.</h2><p class="lead">Pick your dates and send your request. WhatsApp opens with your details ready to send. Nothing is confirmed until the host replies.</p></div>
+  <form class="book" id="bookForm">
+    <div>
+      <div class="cal-top"><button type="button" id="prev" aria-label="Previous month">‹</button><span>Choose check-in, then check-out</span><button type="button" id="next" aria-label="Next month">›</button></div>
+      <div class="months" id="months"></div>
+      <p class="note"><s>00</s> means unavailable</p>
+    </div>
+    <div class="fields">
+      <div><label>Arrival</label><input id="b-in" readonly placeholder="Pick on calendar"></div>
+      <div><label>Departure</label><input id="b-out" readonly placeholder="Pick on calendar"></div>
+      <div><label for="b-ad">Adults</label><select id="b-ad"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+      <div><label for="b-ch">Children</label><select id="b-ch"><option>0</option><option>1</option><option>2</option><option>3</option></select></div>
+      <div class="full"><label>Accommodation</label><input readonly value="Entire guesthouse · 2 bedrooms · up to 4 guests"></div>
+      <div><label for="b-name">Full name</label><input id="b-name" required autocomplete="name"></div>
+      <div><label for="b-email">Email</label><input id="b-email" type="email" required autocomplete="email"></div>
+      <div class="full"><label for="b-wa">WhatsApp number</label><input id="b-wa" type="tel" required placeholder="Include country code" autocomplete="tel"></div>
+      <div class="full"><label for="b-req">Special requests</label><textarea id="b-req" rows="3"></textarea></div>
+      <div class="full"><label>Booking summary</label><div class="sum" id="sum" aria-live="polite">Choose your dates to see your summary.</div></div>
+      <div class="full"><button class="btn primary" style="width:100%" id="bsub">Send booking request on WhatsApp</button><p class="err" id="berr" role="alert"></p><p class="note">No payment is taken here. Your request stays pending until the host confirms it.</p></div>
+    </div>
+  </form>
+</div></section>
+
+<section id="experiences" class="dark"><div class="wrap">
+  <div class="sechead"><p class="sub">Experiences</p><h2>Discover Sri Lanka beyond your stay.</h2><p class="lead">Beaches, reefs, markets and history along the southern coast.</p></div>
+  <div class="rows" id="exp"></div>
+</div></section>
+
+<section id="food"><div class="wrap">
+  <div class="sechead"><p class="sub">Private dining</p><h2>Taste the Authentic Flavours of Sri Lanka.</h2></div>
+  <div class="food">
+    <div class="menu"><h3>Meals on request</h3><p>Choose from the dishes below and we will prepare them during your stay.</p><div id="foodList"></div></div>
+    <form class="formcard" id="foodForm"><h3>Request a meal</h3><div class="fields" id="foodFields"></div><p class="err"></p></form>
+  </div>
+</div></section>
+
+<section id="transport" class="cream"><div class="wrap">
+  <div class="tr">
+    <div>
+      <p class="sub">Getting around</p><h2>Private transportation.</h2>
+      <p class="lead" style="margin:18px 0 28px">Arrivals, departures and day trips arranged for you. Prices are quoted on request.</p>
+      <ul class="svc"><li>Airport pickup</li><li>Airport drop-off</li><li>Private car transfers</li><li>Tuk-tuk experiences</li><li>Scooter rental requests</li><li>Private van services</li><li>Southern Sri Lanka sightseeing</li><li>Custom transportation requests</li></ul>
+    </div>
+    <form class="panel" id="trForm"><h3>Transport request</h3><div class="fields" id="trFields"></div><p class="err"></p></form>
+  </div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <div class="sechead"><p class="sub">Gallery</p><h2>Inside The Mango Tree House.</h2><p class="lead">Real photographs of the property.</p></div>
+  <div class="filters" id="filters"></div><div class="gal" id="gal"></div>
+</div></section>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous">‹</button><img alt=""><p></p><button class="nx" aria-label="Next">›</button></div>
+
+<section id="location" class="dark"><div class="wrap">
+  <div class="sechead"><p class="sub">Location</p><h2>Find us in Hikkaduwa.</h2></div>
+  <div class="map">
+    <iframe title="The Mango Tree House on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=6.1327653,80.1199745&z=15&output=embed"></iframe>
+    <div class="card"><h3>The Mango Tree House</h3><p>Hikkaduwa, Sri Lanka</p>
+      <a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=6.1327653,80.1199745">Get directions</a>
+      <a class="btn outline" target="_blank" rel="noopener" href="https://share.google/0sSdsIJ0OaZ0Syz1O">Open in Google Maps</a></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <div>
+    <h2>Get in touch.</h2>
+    <form id="ctForm"><div class="fields" id="ctFields"></div><p class="err"></p></form>
+    <div class="links"><span>WhatsApp: <a id="waText" target="_blank" rel="noopener"></a></span>
+      <!-- EDIT: add your email and social links here, e.g. <a href="mailto:you@example.com">you@example.com</a> -->
+      <a target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1101399630114250743">View our Airbnb listing</a></div>
+  </div>
+  <div>
+    <h2>Questions.</h2>
+    <details><summary>How do I book?</summary><p>Choose your dates and send your request. WhatsApp opens with your details. Nothing is confirmed until the host replies and confirms.</p></details>
+    <details><summary>How many guests can stay?</summary><p>Up to 4 guests in 2 bedrooms.</p></details>
+    <details><summary>Are pets welcome?</summary><p>The listing states the property is pet-friendly. Please mention any pets in your request.</p></details>
+    <details><summary>Can you arrange meals and transport?</summary><p>Yes. Use the food and transport forms and we will reply to confirm availability and price.</p></details>
+    <details><summary>What are check-in and check-out times?</summary><p>Please ask us on WhatsApp and we will confirm timings for your dates.</p></details>
+  </div>
+</div></section>
+
+<footer><div class="in"><div><b>The Mango Tree House</b><small>Find Your Peace in Paradise.</small></div><small>© <span id="yr"></span> The Mango Tree House · Hikkaduwa, Sri Lanka</small></div></footer>
+<a class="wa" id="waFloat" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬 <span>Chat on WhatsApp</span></a>
+<script src="script.js"></script>
+</body>
+</html>
